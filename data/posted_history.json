@@ -3130,5 +3130,17 @@
         "title": "Searching for distant planets with Astra",
         "type": "news",
         "date_posted": "2026-11-28T09:04:46.805442"
+    },
+    {
+        "url": "http://arxiv.org/abs/2611.34925v1",
+        "title": "One Ocean, Many Tasks: A Data-Grounded Simulation Suite and Benchmark for Marine Robotics",
+        "type": "paper",
+        "date_posted": "2026-11-29T08:59:19.116490"
+    },
+    {
+        "url": "https://huggingface.co/blog/video-trainium3",
+        "title": "Taking Trainium3 to the Track: Generating Videos with LTX-2.5",
+        "type": "news",
+        "date_posted": "2026-11-29T08:59:19.119108"
     }
 ]
