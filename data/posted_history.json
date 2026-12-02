@@ -3166,5 +3166,17 @@
         "title": "Building the next cognitive network",
         "type": "news",
         "date_posted": "2026-12-01T17:40:34.020640"
+    },
+    {
+        "url": "http://arxiv.org/abs/2612.02442v1",
+        "title": "Freehand: The Bitter Lesson Comes to Agent Harnesses",
+        "type": "paper",
+        "date_posted": "2026-12-02T22:57:23.601682"
+    },
+    {
+        "url": "https://www.theverge.com/tech/1048977/google-gemini-4-live-launch",
+        "title": "Google says its new Gemini 4 voice model is faster \u2014 and can speak before you do",
+        "type": "news",
+        "date_posted": "2026-12-02T22:57:23.603914"
     }
 ]
