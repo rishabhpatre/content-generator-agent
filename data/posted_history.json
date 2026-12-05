@@ -3190,5 +3190,17 @@
         "title": "Forget the hyperbole. Here's what Anthropic's encryption paper really means.",
         "type": "news",
         "date_posted": "2026-12-04T02:12:17.878640"
+    },
+    {
+        "url": "http://arxiv.org/abs/2612.06312v1",
+        "title": "Training Expressive Video Diffusion World Models from Scratch in Under 50 GPU Hours",
+        "type": "paper",
+        "date_posted": "2026-12-05T09:24:21.459613"
+    },
+    {
+        "url": "https://www.theverge.com/tech/1050304/doordash-november-cyberattack-ai-tools-data-breach",
+        "title": "DoorDash systems were hacked using \u2018automated AI tools\u2019",
+        "type": "news",
+        "date_posted": "2026-12-05T09:24:21.462979"
     }
 ]
