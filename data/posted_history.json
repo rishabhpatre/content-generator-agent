@@ -3202,5 +3202,17 @@
         "title": "DoorDash systems were hacked using \u2018automated AI tools\u2019",
         "type": "news",
         "date_posted": "2026-12-05T09:24:21.462979"
+    },
+    {
+        "url": "http://arxiv.org/abs/2612.06322v1",
+        "title": "Agentic Geometric Perception",
+        "type": "paper",
+        "date_posted": "2026-12-06T09:04:42.204358"
+    },
+    {
+        "url": "https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography",
+        "title": "OpenAI and Anthropic found \u2018weaknesses\u2019 in internet cryptography",
+        "type": "news",
+        "date_posted": "2026-12-06T09:04:42.206601"
     }
 ]
