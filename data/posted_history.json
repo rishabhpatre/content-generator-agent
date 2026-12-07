@@ -3214,5 +3214,17 @@
         "title": "OpenAI and Anthropic found \u2018weaknesses\u2019 in internet cryptography",
         "type": "news",
         "date_posted": "2026-12-06T09:04:42.206601"
+    },
+    {
+        "url": "http://arxiv.org/abs/2612.07908v1",
+        "title": "AI Agents Can Self-Govern",
+        "type": "paper",
+        "date_posted": "2026-12-07T10:05:52.574469"
+    },
+    {
+        "url": "https://openai.com/index/joint-statement-recent-advances-cryptography",
+        "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
+        "type": "news",
+        "date_posted": "2026-12-07T10:05:52.628828"
     }
 ]
