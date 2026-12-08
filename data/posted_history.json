@@ -3226,5 +3226,17 @@
         "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
         "type": "news",
         "date_posted": "2026-12-07T10:05:52.628828"
+    },
+    {
+        "url": "http://arxiv.org/abs/2612.11711v1",
+        "title": "Action Decision Models for Computer Use",
+        "type": "paper",
+        "date_posted": "2026-12-08T12:00:47.744220"
+    },
+    {
+        "url": "https://www.theverge.com/ai-artificial-intelligence/1051371/nvidia-microsoft-openai-ai-agents-connect",
+        "title": "Nvidia, Microsoft, and OpenAI team up to connect AI agents",
+        "type": "news",
+        "date_posted": "2026-12-08T12:00:47.747262"
     }
 ]
