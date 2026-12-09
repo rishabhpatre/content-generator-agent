@@ -3238,5 +3238,17 @@
         "title": "Nvidia, Microsoft, and OpenAI team up to connect AI agents",
         "type": "news",
         "date_posted": "2026-12-08T12:00:47.747262"
+    },
+    {
+        "url": "http://arxiv.org/abs/2612.13684v1",
+        "title": "AmphionLive: An Open-Source Full-Duplex Voice Interaction Agent",
+        "type": "paper",
+        "date_posted": "2026-12-09T13:04:25.007883"
+    },
+    {
+        "url": "https://www.technologyreview.com/2026/12/08/1151617/creator-pokemon-go-ai-model-real-world/",
+        "title": "The creator of Pok\u00e9mon Go has built an AI model that mirrors the real world",
+        "type": "news",
+        "date_posted": "2026-12-09T13:04:25.010522"
     }
 ]
