@@ -3250,5 +3250,17 @@
         "title": "The creator of Pok\u00e9mon Go has built an AI model that mirrors the real world",
         "type": "news",
         "date_posted": "2026-12-09T13:04:25.010522"
+    },
+    {
+        "url": "http://arxiv.org/abs/2612.15466v1",
+        "title": "Proof or Hack? Hacks are Contagious, Intelligence is Less So",
+        "type": "paper",
+        "date_posted": "2026-12-10T15:35:41.968473"
+    },
+    {
+        "url": "https://arstechnica.com/security/2026/12/msft-president-says-ai-models-converse-using-language-humans-dont-understand/",
+        "title": "Microsoft president says AI models converse using \"language\" humans don't understand",
+        "type": "news",
+        "date_posted": "2026-12-10T15:35:41.973478"
     }
 ]
