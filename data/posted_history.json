@@ -3262,5 +3262,17 @@
         "title": "Microsoft president says AI models converse using \"language\" humans don't understand",
         "type": "news",
         "date_posted": "2026-12-10T15:35:41.973478"
+    },
+    {
+        "url": "http://arxiv.org/abs/2612.17333v1",
+        "title": "Mini-Frontier-Lab: Can Agents Automate AI Research and Train Language Models from Scratch?",
+        "type": "paper",
+        "date_posted": "2026-12-11T16:44:05.676500"
+    },
+    {
+        "url": "https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/",
+        "title": "New updates to SynthID Detector",
+        "type": "news",
+        "date_posted": "2026-12-11T16:44:05.679186"
     }
 ]
