@@ -3286,5 +3286,17 @@
         "title": "How Mozilla used GPT-6 Cyber to find 146 Firefox bugs",
         "type": "news",
         "date_posted": "2026-12-12T15:45:47.493376"
+    },
+    {
+        "url": "http://arxiv.org/abs/2612.17336v1",
+        "title": "Agentic Video Motion Editing with Point Tracks",
+        "type": "paper",
+        "date_posted": "2026-12-13T14:40:52.781507"
+    },
+    {
+        "url": "https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games",
+        "title": "Researchers derailed AI cyberattacks with video games",
+        "type": "news",
+        "date_posted": "2026-12-13T14:40:52.784589"
     }
 ]
