@@ -3298,5 +3298,17 @@
         "title": "Researchers derailed AI cyberattacks with video games",
         "type": "news",
         "date_posted": "2026-12-13T14:40:52.784589"
+    },
+    {
+        "url": "http://arxiv.org/abs/2612.19034v1",
+        "title": "PLAMI: Efficient Robot Agents for Long-Horizon Manipulation",
+        "type": "paper",
+        "date_posted": "2026-12-14T15:58:00.452128"
+    },
+    {
+        "url": "https://www.technologyreview.com/2026/12/14/1152751/doctors-are-getting-paid-500-an-hour-to-create-ai-clones-of-themselves/",
+        "title": "Doctors are getting paid $500 an hour to create AI clones of themselves",
+        "type": "news",
+        "date_posted": "2026-12-14T15:58:00.455523"
     }
 ]
