@@ -3310,5 +3310,17 @@
         "title": "Doctors are getting paid $500 an hour to create AI clones of themselves",
         "type": "news",
         "date_posted": "2026-12-14T15:58:00.455523"
+    },
+    {
+        "url": "http://arxiv.org/abs/2612.22951v1",
+        "title": "Just-in-Time Worlds: An Agentic World Model That Grows Where You Go",
+        "type": "paper",
+        "date_posted": "2026-12-15T20:34:49.769239"
+    },
+    {
+        "url": "https://www.theverge.com/ai-artificial-intelligence/1056752/metr-ai-conceal-tasks-research",
+        "title": "AI is getting smarter \u2014 and better at hiding what it\u2019s up to",
+        "type": "news",
+        "date_posted": "2026-12-15T20:34:49.778725"
     }
 ]
