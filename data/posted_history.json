@@ -3322,5 +3322,17 @@
         "title": "AI is getting smarter \u2014 and better at hiding what it\u2019s up to",
         "type": "news",
         "date_posted": "2026-12-15T20:34:49.778725"
+    },
+    {
+        "url": "http://arxiv.org/abs/2612.25144v1",
+        "title": "PokeBot: Physics-Ready Digital Twins from a Phone and a Poke",
+        "type": "paper",
+        "date_posted": "2026-12-16T12:39:28.105794"
+    },
+    {
+        "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-on-a-real-robot-arm",
+        "title": "Ash drives a real robot arm from an 8 GB Jetson, with skills learned in simulation",
+        "type": "news",
+        "date_posted": "2026-12-16T12:39:28.108496"
     }
 ]
