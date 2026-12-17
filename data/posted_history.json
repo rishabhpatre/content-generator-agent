@@ -3334,5 +3334,17 @@
         "title": "Ash drives a real robot arm from an 8 GB Jetson, with skills learned in simulation",
         "type": "news",
         "date_posted": "2026-12-16T12:39:28.108496"
+    },
+    {
+        "url": "http://arxiv.org/abs/2612.27227v1",
+        "title": "Sampling a Language Model by Perturbing Its Weights",
+        "type": "paper",
+        "date_posted": "2026-12-17T07:29:57.510650"
+    },
+    {
+        "url": "https://www.technologyreview.com/2026/12/16/1153039/bots-have-taken-over-the-internet-the-data-confirms-it/",
+        "title": "Bots have taken over the internet. The data confirms it",
+        "type": "news",
+        "date_posted": "2026-12-17T07:29:57.513389"
     }
 ]
