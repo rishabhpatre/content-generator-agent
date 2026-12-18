@@ -3346,5 +3346,17 @@
         "title": "Bots have taken over the internet. The data confirms it",
         "type": "news",
         "date_posted": "2026-12-17T07:29:57.513389"
+    },
+    {
+        "url": "http://arxiv.org/abs/2612.29444v1",
+        "title": "Accelerating Video World Models at the Edge via Defect-Adaptive Reanchoring",
+        "type": "paper",
+        "date_posted": "2026-12-18T06:53:32.336969"
+    },
+    {
+        "url": "https://www.technologyreview.com/2026/12/17/1153367/charts-ai-2026/",
+        "title": "These 10 charts show what changed in AI in 2026",
+        "type": "news",
+        "date_posted": "2026-12-18T06:53:32.340755"
     }
 ]
