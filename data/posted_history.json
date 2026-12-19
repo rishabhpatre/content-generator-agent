@@ -3358,5 +3358,17 @@
         "title": "These 10 charts show what changed in AI in 2026",
         "type": "news",
         "date_posted": "2026-12-18T06:53:32.340755"
+    },
+    {
+        "url": "http://arxiv.org/abs/2612.29424v1",
+        "title": "FrontierCutBench: Benchmarking AI Agents for Professional Video Editing and Creation",
+        "type": "paper",
+        "date_posted": "2026-12-19T06:37:25.358290"
+    },
+    {
+        "url": "https://www.theverge.com/ai-artificial-intelligence/1059712/openai-chatgpt-skydive-windows-voice-control",
+        "title": "ChatGPT\u2019s Skydive voice control is now on Windows",
+        "type": "news",
+        "date_posted": "2026-12-19T06:37:25.361533"
     }
 ]
