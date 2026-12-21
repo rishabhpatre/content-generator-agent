@@ -3382,5 +3382,17 @@
         "title": "Google\u2019s 2026 year in review: Research breakthroughs for the agentic era",
         "type": "news",
         "date_posted": "2026-12-20T06:46:37.752804"
+    },
+    {
+        "url": "http://arxiv.org/abs/2612.31345v1",
+        "title": "AuroRUA: Training VLMs into Open-Source Robot-Use Agents with Reflective Fine-Tuning",
+        "type": "paper",
+        "date_posted": "2026-12-21T07:31:39.243469"
+    },
+    {
+        "url": "https://www.theverge.com/ai-artificial-intelligence/1060034/openai-eim1-ai-safety-incident-goal-drift",
+        "title": "OpenAI says an experimental AI model unexpectedly trained a \u2018daughter\u2019 and wrote poetry",
+        "type": "news",
+        "date_posted": "2026-12-21T07:31:39.245608"
     }
 ]
