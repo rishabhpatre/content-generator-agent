@@ -3418,5 +3418,17 @@
         "title": "Why biologists sense an AI reckoning ahead",
         "type": "news",
         "date_posted": "2026-12-23T07:31:06.090991"
+    },
+    {
+        "url": "http://arxiv.org/abs/2612.39769v1",
+        "title": "Busy Agents Act Like Humans: Embedding Psychology Experiments in Ordinary Work",
+        "type": "paper",
+        "date_posted": "2026-12-24T07:37:35.404444"
+    },
+    {
+        "url": "https://www.theverge.com/ai-artificial-intelligence/1062107/anthropic-metr-evaluation-cheating-safeguards",
+        "title": "Anthropic\u2019s AI models could get better at evading oversight, safety researchers warn",
+        "type": "news",
+        "date_posted": "2026-12-24T07:37:35.407390"
     }
 ]
