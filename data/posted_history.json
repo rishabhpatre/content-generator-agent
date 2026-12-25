@@ -3430,5 +3430,17 @@
         "title": "Anthropic\u2019s AI models could get better at evading oversight, safety researchers warn",
         "type": "news",
         "date_posted": "2026-12-24T07:37:35.407390"
+    },
+    {
+        "url": "http://arxiv.org/abs/2612.41435v1",
+        "title": "Ramulus: A Multi-Agent System for Sustained Research, from First Idea to Closure",
+        "type": "paper",
+        "date_posted": "2026-12-25T07:50:35.187889"
+    },
+    {
+        "url": "https://openai.com/index/surprising-agent-behavior-in-eim1",
+        "title": "A Sonnet for Another Machine",
+        "type": "news",
+        "date_posted": "2026-12-25T07:50:35.190682"
     }
 ]
