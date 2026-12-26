@@ -3442,5 +3442,17 @@
         "title": "A Sonnet for Another Machine",
         "type": "news",
         "date_posted": "2026-12-25T07:50:35.190682"
+    },
+    {
+        "url": "http://arxiv.org/abs/2612.41455v1",
+        "title": "WorldShop: Training-Free Scene Editing for Interactive World Models",
+        "type": "paper",
+        "date_posted": "2026-12-26T07:30:42.845929"
+    },
+    {
+        "url": "https://www.technologyreview.com/2026/12/24/1151655/book-review-ai-giving-extreme-future-shock/",
+        "title": "AI is giving people an extreme case of future shock",
+        "type": "news",
+        "date_posted": "2026-12-26T07:30:42.849209"
     }
 ]
