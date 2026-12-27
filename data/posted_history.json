@@ -3454,5 +3454,17 @@
         "title": "AI is giving people an extreme case of future shock",
         "type": "news",
         "date_posted": "2026-12-26T07:30:42.849209"
+    },
+    {
+        "url": "http://arxiv.org/abs/2612.41456v1",
+        "title": "One Native MLLM to Unify Streaming Spatial Reasoning and Reconstruction",
+        "type": "paper",
+        "date_posted": "2026-12-27T07:29:38.740302"
+    },
+    {
+        "url": "https://www.theverge.com/ai-artificial-intelligence/1062692/rabbit-r1-rebirth-os3-software-update",
+        "title": "Rabbit R1 gets a \u2018rebirth\u2019 with OS3 software overhaul",
+        "type": "news",
+        "date_posted": "2026-12-27T07:29:38.743291"
     }
 ]
