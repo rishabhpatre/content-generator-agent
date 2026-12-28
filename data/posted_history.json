@@ -3466,5 +3466,17 @@
         "title": "Rabbit R1 gets a \u2018rebirth\u2019 with OS3 software overhaul",
         "type": "news",
         "date_posted": "2026-12-27T07:29:38.743291"
+    },
+    {
+        "url": "http://arxiv.org/abs/2612.41437v1",
+        "title": "RUA-R1: Scaling Reinforcement Learning across Heterogeneous Simulators for Robot-Use Agents",
+        "type": "paper",
+        "date_posted": "2026-12-28T08:28:21.293918"
+    },
+    {
+        "url": "https://www.theverge.com/ai-artificial-intelligence/1057707/jensen-huang-founder-myth",
+        "title": "Jensen Huang and the dark side of the founder myth",
+        "type": "news",
+        "date_posted": "2026-12-28T08:28:21.300302"
     }
 ]
