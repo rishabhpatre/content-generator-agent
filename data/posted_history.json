@@ -3478,5 +3478,17 @@
         "title": "Jensen Huang and the dark side of the founder myth",
         "type": "news",
         "date_posted": "2026-12-28T08:28:21.300302"
+    },
+    {
+        "url": "http://arxiv.org/abs/2612.45193v1",
+        "title": "ORA: A Controlled Study of Scaffolding and Action Abstraction for Open Robot-Use Agents",
+        "type": "paper",
+        "date_posted": "2026-12-29T08:35:09.834751"
+    },
+    {
+        "url": "https://arstechnica.com/security/2026/12/2026-was-the-year-that-ai-changed-security-forever/",
+        "title": "2026 was the year that AI changed security forever",
+        "type": "news",
+        "date_posted": "2026-12-29T08:35:09.837125"
     }
 ]
