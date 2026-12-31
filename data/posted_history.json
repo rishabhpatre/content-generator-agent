@@ -3502,5 +3502,17 @@
         "title": "Meta\u2019s AI chief called humans \u2018stupid\u2019 and predicted a post-AI society where humans don\u2019t work",
         "type": "news",
         "date_posted": "2026-12-30T08:09:35.418767"
+    },
+    {
+        "url": "http://arxiv.org/abs/2612.49157v1",
+        "title": "AnthroVLA: Towards Human-Like Whole-Body Intelligence",
+        "type": "paper",
+        "date_posted": "2026-12-31T08:11:21.106956"
+    },
+    {
+        "url": "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi",
+        "title": "Google\u2019s Gemini AI code breach is being investigated by the FBI",
+        "type": "news",
+        "date_posted": "2026-12-31T08:11:21.109269"
     }
 ]
