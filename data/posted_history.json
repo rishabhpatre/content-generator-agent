@@ -3514,5 +3514,17 @@
         "title": "Google\u2019s Gemini AI code breach is being investigated by the FBI",
         "type": "news",
         "date_posted": "2026-12-31T08:11:21.109269"
+    },
+    {
+        "url": "http://arxiv.org/abs/2612.51130v1",
+        "title": "Sapience: A Hybrid Architecture for Long-Context Reasoning and Continual Learning",
+        "type": "paper",
+        "date_posted": "2027-01-01T08:39:45.786564"
+    },
+    {
+        "url": "https://www.theverge.com/report/1057753/ai-tech-data-center-influence-energy-electricity-grids",
+        "title": "2026\u2019s biggest power play",
+        "type": "news",
+        "date_posted": "2027-01-01T08:39:45.791149"
     }
 ]
